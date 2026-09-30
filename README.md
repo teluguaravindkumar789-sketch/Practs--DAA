@@ -48,3 +48,28 @@ The Knapsack Problem was implemented using Dynamic Programming to find the maxim
 Conclusion:
 
 Dynamic Programming provides an efficient and optimal solution to the Knapsack Problem, reducing repeated calculations and improving performance compared with the recursive approach.
+
+ ##Practical_6
+__Summary
+
+       Chain Matrix Multiplication is used to find the best order to multiply a group of matrices. Dynamic Programming stores the results of smaller problems and uses them        solve the bigger problem. This reduces repeated calculations and saves time.
+
+__Conclusion
+
+       Dynamic Programming helps find the minimum number of multiplications needed to multiply a chain of matrices. It gives an efficient and optimal solution.
+
+       Dynamic Programming provides an efficient and optimal solution to the Knapsack Problem, reducing repeated calculations and improving performance compared with the          recursive approach.
+
+##practical_8
+
+__Summary
+
+       BFS and DFS are methods used to visit all the nodes of a graph.
+
+       BFS visits nodes level by level and uses a queue.
+       DFS visits nodes deeply one by one and uses a stack or recursion.
+
+__Conclusion
+
+       BFS and DFS are useful graph traversal techniques. BFS is useful for level-wise searching, while DFS is useful for deep searching and backtracking.
+
